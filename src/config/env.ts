@@ -25,7 +25,7 @@ const envSchema = z.object({
 
   BREVO_API_KEY: z.string().min(1, 'BREVO_API_KEY is required'),
   BREVO_SENDER_EMAIL: z.string().email().default('noreply@luckyheritage.in'),
-  BREVO_SENDER_NAME: z.string().default('Lucky Heritage Co.'),
+  BREVO_SENDER_NAME: z.string().default('Lucky Heritage'),
 
   STRIPE_SECRET_KEY: z.string().min(1, 'STRIPE_SECRET_KEY is required'),
   STRIPE_PUBLISHABLE_KEY: z.string().min(1, 'STRIPE_PUBLISHABLE_KEY is required'),
